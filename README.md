@@ -57,6 +57,13 @@ The one change: v2 adds an explicit list of forbidden words.
 - Staff should review messages before bulk sending; the code checks cannot catch every wording
 
 - Demo Video
+- 
+
+https://github.com/user-attachments/assets/84ec0ffa-6bef-408b-ab25-96eb33224d90
+
+
+
+
   
 
 
