@@ -53,3 +53,10 @@ The one change: v2 adds an explicit list of forbidden words.
 - Internal notes and courier names are never sent to the message prompt
 - Apologetic tone, no invented dates or compensation
 - Staff should review messages before bulk sending; the code checks cannot catch every wording
+
+- Demo Video
+- 
+
+https://github.com/user-attachments/assets/950d34fe-4a87-4b79-bd75-4542f036840a
+
+
