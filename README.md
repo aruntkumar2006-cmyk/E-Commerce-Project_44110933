@@ -47,6 +47,8 @@ See `test-log.md`.
 ## Improvement and re-test
 _Fill in after running `python eval_prompt.py message.txt` and `python eval_prompt.py message_v2.txt`._
 The one change: v2 adds an explicit list of forbidden words.
+#Architecture Diagram
+<img width="897" height="268" alt="Screenshot 2026-12-07 113304" src="https://github.com/user-attachments/assets/79fd0b9d-3480-48c8-98bd-113475105f39" />
 
 ## Responsible AI
 - Synthetic data only; no customer names or addresses
