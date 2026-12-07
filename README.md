@@ -59,7 +59,11 @@ The one change: v2 adds an explicit list of forbidden words.
 - Demo Video
 - 
 
-https://github.com/user-attachments/assets/84ec0ffa-6bef-408b-ab25-96eb33224d90
+
+
+https://github.com/user-attachments/assets/1698afae-2520-41eb-8664-03a66e8c4b12
+
+
 
 
 
